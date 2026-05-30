@@ -164,3 +164,4 @@ A mudança foi inserida no quadro Kanban como um novo card na coluna "A Fazer", 
 ### Lição aprendida
 
 Projetos ágeis devem acomodar mudanças sem destruir o que já foi construído. O Kanban permitiu visibilidade imediata do novo requisito para toda a equipe, reduzindo retrabalho e falhas de comunicação.
+"# Gest-o-de-controle-de-qualidade-"  
